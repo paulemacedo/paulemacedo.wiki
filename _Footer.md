@@ -1,1 +1,0 @@
-/badges/streak7.svg" height="150" alt="python logo"/>](https://tryhackme.com/paulemacedo/badges/7-day-streak)
