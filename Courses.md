@@ -1,6 +1,6 @@
 # Certifications
 | Name | Expiration
-| --- | ---
+| --- | --- |
 | [Cambridge Assessment English](https://1drv.ms/b/s!AielbXlFzG39iYkxbWaUXNFf1ZTE9A?e=hSuS3f) | never
 
 # Tech
