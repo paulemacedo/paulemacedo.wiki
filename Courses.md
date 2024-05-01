@@ -1,5 +1,9 @@
-# Tech
+# Certifications
+| Name | Expiration
+| --- | ---
+| [Cambridge Assessment English](https://1drv.ms/b/s!AielbXlFzG39iYkxbWaUXNFf1ZTE9A?e=hSuS3f) | never
 
+# Tech
 | Name | Organizadora | Horas |
 | ---  |  ---  | --- |
 | [Santander Bootcamp Cibersegurança](https://www.dio.me/certificate/SVNHI4OA) | Dio.me | 53 hours |
@@ -19,7 +23,6 @@
 | [Hacking Dublin Tech](https://dio.me/certificate/JJN65SWV/share) | Dio.me | 1 hours |
 
 # Misc
-
 | Name | Horas |
 | ---  |  ---  |
 | [Workshop de Roteiro](https://1drv.ms/b/s!AielbXlFzG39iYksqwMaX60TiR0y-Q?e=SW2K5V) | 8 hours |
