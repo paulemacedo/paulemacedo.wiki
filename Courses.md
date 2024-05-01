@@ -14,7 +14,9 @@
 | [Comunicação e Tecnologia](https://1drv.ms/b/s!AielbXlFzG39iYkwAVM_SgQ-7CQzgA?e=FjPUhO) | Instituto Coca Cola Brasil | 32 hours
 | [Carreira em Cybersecurity Lições de uma Profissional Internacional](https://dio.me/certificate/ARCKZ5N8/share) | Dio.me | 1 hours |
 | [10 Passos para Você Conquistar sua Vaga que Paga em Dólar ou Euro](https://dio.me/certificate/FSVWCKHW/share) | Dio.me | 1 hours |
-
+| [Hacking Lisbon Tech](https://dio.me/certificate/OQMK6BAF/share) | Dio.me | 1 hours |
+| [Hacking Dubai Tech](https://dio.me/certificate/BFXWBDMZ/share) | Dio.me | 1 hours |
+| [Hacking Dublin Tech](https://dio.me/certificate/JJN65SWV/share) | Dio.me | 1 hours |
 
 # Misc
 
