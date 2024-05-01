@@ -23,6 +23,6 @@
 | [Hacking Dublin Tech](https://dio.me/certificate/JJN65SWV/share) | Dio.me | 1 hours |
 
 # Misc
-| Name | Horas |
-| ---  |  ---  |
-| [Workshop de Roteiro](https://1drv.ms/b/s!AielbXlFzG39iYksqwMaX60TiR0y-Q?e=SW2K5V) | 8 hours |
+| Name | Organizadora | Horas |
+| ---  |  ---  | --- |
+| [Workshop de Roteiro](https://1drv.ms/b/s!AielbXlFzG39iYksqwMaX60TiR0y-Q?e=SW2K5V) | A Dona da Casa Produções | 8 hours |
