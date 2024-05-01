@@ -4,9 +4,11 @@
 | Name | Expiration
 | --- | --- |
 | [Cambridge Assessment English](https://1drv.ms/b/s!AielbXlFzG39iYkxbWaUXNFf1ZTE9A?e=hSuS3f) | never
+
 # Badges
 <img src="https://github.com/paulemacedo/paulemacedo/assets/59907505/913f56d1-fb83-41f8-ab47-9c6ee78991eb" alt="Santander" width="100" >
 <img src="https://github.com/paulemacedo/paulemacedo/assets/59907505/398dfdb9-a4ca-4241-966c-57aaf497e9b1" alt="Cybersec" width="100" >
+<img src="https://github.com/paulemacedo/paulemacedo/assets/59907505/27e4c410-0d1b-4fab-88e6-540122de74d3" alt="Ransomware" width="100" >
 <img src="https://github.com/paulemacedo/paulemacedo/assets/59907505/86f0bd81-2fc8-426d-a713-f492d98d30ca" alt="Github" width="100" >
 <img src="https://github.com/paulemacedo/paulemacedo/assets/59907505/bfbd3834-985a-441e-9cf1-1e6a96e47f09" alt="Soft Skills" width="100" >
 
